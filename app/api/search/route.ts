@@ -7,7 +7,8 @@ import { demoListings } from "@/lib/demo";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-export const maxDuration = 800;
+// Vercel Hobby caps functions at 300 s. Raise this only on a paid plan.
+export const maxDuration = 300;
 
 function prepare(raw: RawListing[], agentLabel: string, c: BuyCriteria, origin: Point | null): Listing[] {
   const out: Listing[] = [];
