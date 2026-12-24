@@ -33,6 +33,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </nav>
         </header>
         {children}
+        <footer style={{ padding: "12px 16px", textAlign: "right", fontSize: 12, opacity: 0.65 }}>
+          &copy; 2026 Jon Christie &middot;{" "}
+          <a href="https://jonchristie.net" style={{ color: "inherit" }}>jonchristie.net</a>
+        </footer>
       </body>
     </html>
   );
